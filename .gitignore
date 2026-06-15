@@ -1,0 +1,29 @@
+# === Datos ===
+Data_Melanoma_Cancer/
+Dataset_Melanoma_Cancer.zip
+*.zip
+
+# === Modelos entrenados (pesados, no se versionan) ===
+*.keras
+*.h5
+*.pb
+*.tflite
+
+# === Material de clase / scripts auxiliares ===
+s04_2_Transfer_Learning_in_Images.ipynb
+_fix_conclusions.py
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# === Entornos / IDE ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
